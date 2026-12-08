@@ -1,0 +1,20 @@
+{
+  "name": "pyqt_toast_notification",
+  "package": "pyqt-toast-notification",
+  "version": "1.0.0",
+  "title": "مكتبة pyqt_toast_notification — مكتبة pyqttoast للغة APL للغة APL",
+  "description": "مكتبة pyqttoast للغة APL. كلمات عربية للغة APL تلف حزمة pyqttoast.",
+  "entry": "pyqt_toast_notification_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pyqt-toast-notification"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pyqt_toast_notification"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pyqt_toast_notification"
+}
